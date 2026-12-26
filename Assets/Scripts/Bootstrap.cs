@@ -3,22 +3,17 @@ using UnityEngine.UI;
 
 public class Bootstrap : MonoBehaviour
 {
-    [Header("Save System")]
-    [SerializeField] private bool _useJsonSave = true;
-
     public ScoreManager ScoreManager { get; private set; }
-    public ISaveSystem SaveSystem { get; private set; }
+    public string Username = "Player";
 
     [SerializeField] private Text _counterText;
-    [SerializeField] private Text _highScoreText;
 
     private void Awake()
     {
-        SaveSystem = _useJsonSave
-            ? gameObject.AddComponent<JsonSaveSystem>()
-            : gameObject.AddComponent<PlayerPrefsSaveSystem>();
+        if (string.IsNullOrWhiteSpace(Username))
+            Username = "Player";
 
-        ScoreManager = new ScoreManager(SaveSystem);
+        ScoreManager = new ScoreManager();
 
         var spawner = FindObjectOfType<Spawner>();
         if (spawner != null)
@@ -33,19 +28,11 @@ public class Bootstrap : MonoBehaviour
             if (_counterText == null)
                 Debug.LogError("Bootstrap: Could not find 'CurrentScore' Text");
         }
-        if (_highScoreText == null)
-        {
-            _highScoreText = GameObject.Find("HighScore")?.GetComponent<Text>();
-            if (_highScoreText == null)
-                Debug.LogError("Bootstrap: Could not find 'HighScore' Text");
-        }
     }
 
     private void Update()
     {
         if (_counterText != null)
             _counterText.text = ScoreManager.CurrentScore.ToString();
-        if (_highScoreText != null)
-            _highScoreText.text = ScoreManager.HighScore.ToString();
     }
 }
