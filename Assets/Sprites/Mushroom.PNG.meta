@@ -1,0 +1,495 @@
+fileFormatVersion: 2
+guid: 70120f1ca91c040dcac403e7cbde97de
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8709257354530254819
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_0
+  - first:
+      213: 4737412955919748865
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_1
+  - first:
+      213: -6431559388860194149
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_2
+  - first:
+      213: 3884189749210441024
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_3
+  - first:
+      213: 8714380714247780641
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_4
+  - first:
+      213: -8593998898178328013
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_5
+  - first:
+      213: -3405059876348843143
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_6
+  - first:
+      213: -4956664602770551266
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_7
+  - first:
+      213: 1723233298814210524
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_8
+  - first:
+      213: -4550786847349848640
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_9
+  - first:
+      213: -4036103241944683858
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_10
+  - first:
+      213: -5780183245026418525
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_11
+  - first:
+      213: -7268499909701165302
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_12
+  - first:
+      213: 2403614723196207103
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_13
+  - first:
+      213: 2078137289807417463
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_14
+  - first:
+      213: -5384219627666629911
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_15
+  - first:
+      213: -943749939499972761
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_16
+  - first:
+      213: 7050792426164178576
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_17
+  - first:
+      213: 926244789755622324
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_18
+  - first:
+      213: -1080203785499726365
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_19
+  - first:
+      213: 3216433844413854108
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_20
+  - first:
+      213: 2250037634618731418
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_21
+  - first:
+      213: -8811553726473158905
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_22
+  - first:
+      213: 4215380196244084606
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_23
+  - first:
+      213: 6621284712215896866
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_24
+  - first:
+      213: -2138759160131051628
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_25
+  - first:
+      213: 3166438762543657359
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_26
+  - first:
+      213: -7468064119923561722
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_27
+  - first:
+      213: 2270801760629883570
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_28
+  - first:
+      213: -1327827880603187374
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_29
+  - first:
+      213: -8247899859913898402
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_30
+  - first:
+      213: 352599723201055986
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_31
+  - first:
+      213: -972831932359831474
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_32
+  - first:
+      213: -8416842482446021194
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_33
+  - first:
+      213: 3465242185807551439
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_34
+  - first:
+      213: -8621233862970745718
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_35
+  - first:
+      213: 7820947892036641213
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_36
+  - first:
+      213: -3895202397719464246
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_37
+  - first:
+      213: 4911773973221643546
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_38
+  - first:
+      213: -3165579262357671652
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_39
+  - first:
+      213: -1133366046346100262
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_40
+  - first:
+      213: -7078665126083289951
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_41
+  - first:
+      213: 6603717021111444807
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_42
+  - first:
+      213: -5947360599929218828
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_43
+  - first:
+      213: -5610049694411881137
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_44
+  - first:
+      213: 5651124633259113212
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_45
+  - first:
+      213: 4866752948215749437
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_46
+  - first:
+      213: 2162265186202416841
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_47
+  - first:
+      213: 29705333559959527
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_48
+  - first:
+      213: 4984991388116363933
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_49
+  - first:
+      213: 7754855978699605246
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_50
+  - first:
+      213: -7277399752837245642
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_51
+  - first:
+      213: -738339436170562850
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_52
+  - first:
+      213: 5431100358831600912
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_53
+  - first:
+      213: 7440993039232621147
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_54
+  - first:
+      213: 5966262084202274500
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_55
+  - first:
+      213: 2599046516839958590
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_56
+  - first:
+      213: -5696362254774705907
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_57
+  - first:
+      213: 957438422210398151
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_58
+  - first:
+      213: 8738756783018977581
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_59
+  - first:
+      213: -3643549470828178899
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_60
+  - first:
+      213: -419575838533409944
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_61
+  - first:
+      213: 5886248162259977241
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_62
+  - first:
+      213: 4462831772357094562
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_63
+  - first:
+      213: -8724433648473605601
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_64
+  - first:
+      213: -7516479790276324940
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_65
+  - first:
+      213: 7925098243272316395
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_66
+  - first:
+      213: -3934582031147945315
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_67
+  - first:
+      213: -5329325270159247466
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_68
+  - first:
+      213: -3320904203530222135
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_69
+  - first:
+      213: -5494561744892918218
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_70
+  - first:
+      213: -96530412741217526
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_71
+  - first:
+      213: -3782808965746572479
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_72
+  - first:
+      213: 9156993960536055110
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_73
+  - first:
+      213: -4505189491206871289
+    second: B9B52F48-8149-4AC8-A1E4-E8C8B87AFA00_74
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mushroom_0
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 580
+        width: 334
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 271f0783bd9fd43c089f5624bcf11d05
+      internalID: -607187342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom_1
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 587
+        width: 275
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d08fb7513d324d9bb6e67fc6ef27e4e
+      internalID: -1499001864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom_2
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 599
+        width: 360
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5db97c27b5a304a19a23190c23f7becb
+      internalID: -158951011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom_3
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 78
+        width: 360
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a611771847fb4c098e42cc4e70ca849
+      internalID: -125977924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom_4
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 74
+        width: 441
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88f08bc895d7d4160a9200042ac5e730
+      internalID: -2075332325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom_5
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 70
+        width: 519
+        height: 529
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dc699083836c446da763320b8db8319
+      internalID: -989499979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cc000739e059c4734982663814a5ca11
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1535.0,"y":1024.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Mushroom_0: -607187342
+      Mushroom_1: -1499001864
+      Mushroom_2: -158951011
+      Mushroom_3: -125977924
+      Mushroom_4: -2075332325
+      Mushroom_5: -989499979
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

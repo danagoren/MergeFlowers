@@ -5,8 +5,13 @@ public class Sakura : MonoBehaviour
     public int tier;
     public float slotVerticalOffset;
     public float slotHorizontalOffset;
+    public float petalBurstVerticalOffset;
     public Sprite[] spawnAnimationSprites;
     public float animFrameDuration = 0.1f;
+    [ColorUsage(true, true)]
+    private Color glowColor = new Color(2f, 1.43f, 1.51f, 1f); //another option: (2f, 1.3f, 1.7f, 1f);
+    private float glowDuration = 0.7f;
+    private float glowFadeDuration = 0.21f;
 
     private Vector3 offset;
     private Vector3 originalPos;
@@ -108,18 +113,56 @@ public class Sakura : MonoBehaviour
         var targetCell = GridManager.Instance.GetCellFromPosition(other.transform.position);
         GridManager.Instance.RemoveItem(targetCell.x, targetCell.y);
 
+        Vector3 pos = GridManager.Instance.GetCellPosition(targetCell.x, targetCell.y);
+
         Destroy(other.gameObject);
         Destroy(gameObject);
 
         GameObject nextPrefab = Spawner.Instance.sakuraPrefabs[tier + 1];
-        Vector3 pos = GridManager.Instance.GetCellPosition(targetCell.x, targetCell.y);
+
+        Vector3 posPetalBurst = pos;
+        posPetalBurst.y += petalBurstVerticalOffset;
+        posPetalBurst.x += nextPrefab.GetComponent<Sakura>().slotHorizontalOffset;
+        Instantiate(Spawner.Instance.petalBurstPrefab, posPetalBurst, Quaternion.identity);
+
         pos.y += nextPrefab.GetComponent<Sakura>().slotVerticalOffset;
         pos.x += nextPrefab.GetComponent<Sakura>().slotHorizontalOffset;
         GameObject newSakura = Instantiate(nextPrefab, new Vector3(pos.x, pos.y, 0), Quaternion.identity);
         newSakura.name = $"Sakura_{targetCell.x}_{targetCell.y}";
+        newSakura.GetComponent<Sakura>().Glow();
 
         GridManager.Instance.PlaceItem(newSakura, targetCell.x, targetCell.y);
         Spawner.Instance.ScoreManager?.AddScore(1);
+    }
+
+    public void Glow()
+    {
+        StartCoroutine(GlowRoutine());
+    }
+
+    private System.Collections.IEnumerator GlowRoutine()
+    {
+        Color original = _spriteRenderer.color;
+        float fade = Mathf.Min(glowFadeDuration, glowDuration * 0.5f);
+        float hold = glowDuration - 2f * fade;
+        float elapsed = 0f;
+
+        while (elapsed < glowDuration)
+        {
+            elapsed += Time.deltaTime;
+            float t;
+            if (elapsed < fade)
+                t = elapsed / fade;
+            else if (elapsed < fade + hold)
+                t = 1f;
+            else
+                t = 1f - (elapsed - fade - hold) / fade;
+
+            _spriteRenderer.color = Color.Lerp(original, glowColor, Mathf.Clamp01(t));
+            yield return null;
+        }
+
+        _spriteRenderer.color = original;
     }
 
     private void SnapBack()

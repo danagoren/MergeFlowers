@@ -5,6 +5,7 @@ public class Spawner : MonoBehaviour
     public static Spawner Instance { get; private set; }
 
     public GameObject[] sakuraPrefabs;
+    public GameObject petalBurstPrefab;
     public ScoreManager ScoreManager { get; set; }
 
     private void Awake()

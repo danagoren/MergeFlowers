@@ -144,5 +144,6 @@ MonoBehaviour:
   tier: 1
   slotVerticalOffset: 0.1
   slotHorizontalOffset: 0.03
+  petalBurstVerticalOffset: 0.3
   spawnAnimationSprites: []
   animFrameDuration: 0.1

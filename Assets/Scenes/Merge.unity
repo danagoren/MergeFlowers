@@ -3250,6 +3250,7 @@ MonoBehaviour:
   - {fileID: 8385451485077381604, guid: 3880bffcd10f43d9b098eb8ad0094b88, type: 3}
   - {fileID: 8385451485077381604, guid: 887b479c906a40889a0f6a7e83280050, type: 3}
   - {fileID: 8385451485077381604, guid: 40418bc7bb294307ab3b5975c2ce854e, type: 3}
+  petalBurstPrefab: {fileID: 7020388863193791009, guid: 2bfd0aaf8970b45c2a022dc090065168, type: 3}
 --- !u!114 &1005614934
 MonoBehaviour:
   m_ObjectHideFlags: 0

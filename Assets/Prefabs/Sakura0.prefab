@@ -144,6 +144,7 @@ MonoBehaviour:
   tier: 0
   slotVerticalOffset: 0.05
   slotHorizontalOffset: 0
+  petalBurstVerticalOffset: 0.25
   spawnAnimationSprites:
   - {fileID: 1597508821, guid: 8298b8ad082e647f994f51193a5c00ba, type: 3}
   - {fileID: 485128058, guid: 8298b8ad082e647f994f51193a5c00ba, type: 3}
