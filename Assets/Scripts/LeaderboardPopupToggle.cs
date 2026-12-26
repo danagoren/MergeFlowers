@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -5,6 +6,8 @@ using UnityEngine.UI;
 public class LeaderboardPopupToggle : MonoBehaviour
 {
     [SerializeField] private GameObject _popup;
+    [SerializeField] private LeaderboardAPI _leaderboardAPI;
+    [SerializeField] private Bootstrap _gameManager;
 
     private Button _button;
 
@@ -18,6 +21,11 @@ public class LeaderboardPopupToggle : MonoBehaviour
             return;
         }
 
+        if (_leaderboardAPI == null)
+            _leaderboardAPI = FindObjectOfType<LeaderboardAPI>();
+        if (_gameManager == null)
+            _gameManager = FindObjectOfType<Bootstrap>();
+
         _popup.SetActive(false);
         _button.onClick.AddListener(TogglePopup);
     }
@@ -30,6 +38,16 @@ public class LeaderboardPopupToggle : MonoBehaviour
 
     private void TogglePopup()
     {
-        _popup.SetActive(!_popup.activeSelf);
+        bool opening = !_popup.activeSelf;
+        _popup.SetActive(opening);
+
+        if (opening && _leaderboardAPI != null && _gameManager != null)
+            StartCoroutine(SubmitScoreThenFetchLeaderboard());
+    }
+
+    private IEnumerator SubmitScoreThenFetchLeaderboard()
+    {
+        yield return _leaderboardAPI.SubmitScore(_gameManager.Username, _gameManager.XP);
+        yield return _leaderboardAPI.GetLeaderboard();
     }
 }

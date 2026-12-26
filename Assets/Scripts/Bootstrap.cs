@@ -5,6 +5,7 @@ public class Bootstrap : MonoBehaviour
 {
     public ScoreManager ScoreManager { get; private set; }
     public string Username = "Player";
+    public int XP;
 
     [SerializeField] private Text _counterText;
 
@@ -32,7 +33,8 @@ public class Bootstrap : MonoBehaviour
 
     private void Update()
     {
+        XP = ScoreManager.CurrentScore;
         if (_counterText != null)
-            _counterText.text = ScoreManager.CurrentScore.ToString();
+            _counterText.text = XP.ToString();
     }
 }
